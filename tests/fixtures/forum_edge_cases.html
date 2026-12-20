@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Edge Cases Thread</title>
+</head>
+<body>
+<table>
+    <!-- Корректный комментарий -->
+    <tr class="athing comtr" id="2001">
+        <td>
+            <span class="comhead">
+                <a href="user?id=ivan" class="hnuser">ivan</a>
+            </span>
+            <div class="comment">
+                <div class="commtext c00">Корректный комментарий</div>
+            </div>
+        </td>
+    </tr>
+
+    <!-- Удаленный комментарий без автора и текста -->
+    <tr class="athing comtr" id="2002">
+        <td>
+            <span class="comhead">[deleted]</span>
+            <div class="comment">
+                <span class="commtext">[deleted]</span>
+            </div>
+        </td>
+    </tr>
+
+    <!-- Нечисловой ID -->
+    <tr class="athing comtr" id="abc">
+        <td>
+            <span class="comhead">
+                <a href="user?id=broken" class="hnuser">broken</a>
+            </span>
+            <div class="comment">
+                <div class="commtext c00">Не должен попасть в результат</div>
+            </div>
+        </td>
+    </tr>
+
+    <!-- Пустой текст комментария -->
+    <tr class="athing comtr" id="2003">
+        <td>
+            <span class="comhead">
+                <a href="user?id=empty_user" class="hnuser">empty_user</a>
+            </span>
+            <div class="comment">
+                <div class="commtext c00">   </div>
+            </div>
+        </td>
+    </tr>
+</table>
+</body>
+</html>
