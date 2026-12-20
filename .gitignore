@@ -1,0 +1,21 @@
+# Виртуальное окружение
+venv/
+ENV/
+env/
+
+# Кэш Python
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Локальные файлы SQLite и IDE
+*.db
+*.sqlite
+*.sqlite3
+.idea/
+.vscode/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
